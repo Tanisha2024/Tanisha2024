@@ -13,7 +13,7 @@ I'm a Computer Science student graduating in 2027, interested in transforming da
 
 ### 🛠️ Technical Skills
 
-**Languages:** Python, SQL, R
+**Languages:** Python, SQL
 
 **Data Analytics:** Excel, Power BI, Pandas, NumPy, EDA
 
